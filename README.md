@@ -1,16 +1,15 @@
-## Hi there 👋
+<p align="center">
+  <img src="./header.svg" alt="Hamdhan P K, Computer Science student" width="100%">
+</p>
 
-<!--
-**HAMDHAN-PK/HAMDHAN-PK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About
+B.Tech Computer Science student (2023–27) at MES College of Engineering, Kuttippuram.
 
-Here are some ideas to get you started:
+### Working on
+- **Explainable deep learning** for multi-disease retinal image analysis (Fundus, OCT)
+- **Seminar:** multi-agent LLM clinical decision support
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stats
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=HAMDHAN-PK&theme=transparent&hide_border=true" alt="GitHub streak">
+</p>
